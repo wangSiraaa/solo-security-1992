@@ -1,0 +1,4 @@
+{
+  "water": {"ready": 10, "unit": "crate"},
+  "lighting": {"ready": 6, "unit": "set"}
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "order": "JIA",
+    "warehouse": "WH-D",
+    "item": "water",
+    "units": 2,
+    "manifest": "MF-D-JIA"
+  },
+  {
+    "order": "DING",
+    "warehouse": "WH-D",
+    "item": "lighting",
+    "units": 2,
+    "manifest": "MF-D-DING"
+  },
+  {
+    "order": "WU",
+    "warehouse": "WH-D",
+    "item": "lighting",
+    "units": 1,
+    "manifest": "MF-D-WU"
+  },
+  {
+    "order": "JI",
+    "warehouse": "WH-D",
+    "item": "blanket",
+    "units": 1,
+    "manifest": "MF-D-JI"
+  }
+]

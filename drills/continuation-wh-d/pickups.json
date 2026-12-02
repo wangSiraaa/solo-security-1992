@@ -1,0 +1,39 @@
+[
+  {
+    "entry_id": "P-D-01",
+    "order": "JIA",
+    "warehouse": "WH-D",
+    "item": "water",
+    "units": 2,
+    "status": "collected",
+    "time": "2026-11-30T09:10:00"
+  },
+  {
+    "entry_id": "P-D-02",
+    "order": "DING",
+    "warehouse": "WH-D",
+    "item": "lighting",
+    "units": 2,
+    "status": "issued",
+    "time": "2026-11-30T11:40:00"
+  },
+  {
+    "entry_id": "P-D-03",
+    "order": "WU",
+    "warehouse": "WH-D",
+    "item": "lighting",
+    "units": 1,
+    "status": "issued",
+    "time": "2026-11-30T11:50:00"
+  },
+  {
+    "entry_id": "P-D-04",
+    "order": "JI",
+    "warehouse": "WH-D",
+    "item": "blanket",
+    "units": 1,
+    "status": "unknown",
+    "time": "2026-11-30T11:55:00",
+    "note": "offline fragment; cannot tell issued number from real collection"
+  }
+]

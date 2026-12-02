@@ -1,0 +1,16 @@
+[
+  {
+    "order": "JIA",
+    "warehouse": "WH-C",
+    "item": "water",
+    "units": 2,
+    "manifest": "MF-C-JIA"
+  },
+  {
+    "order": "BING",
+    "warehouse": "WH-C",
+    "item": "lighting",
+    "units": 2,
+    "manifest": "MF-C-BING"
+  }
+]

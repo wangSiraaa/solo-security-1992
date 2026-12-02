@@ -1,0 +1,20 @@
+[
+  {
+    "entry_id": "P-A-01",
+    "order": "JIA",
+    "warehouse": "WH-A",
+    "item": "water",
+    "units": 2,
+    "status": "collected",
+    "time": "2026-11-30T09:10:00"
+  },
+  {
+    "entry_id": "P-A-02",
+    "order": "YI",
+    "warehouse": "WH-A",
+    "item": "lighting",
+    "units": 2,
+    "status": "issued",
+    "time": "2026-11-30T09:30:00"
+  }
+]
